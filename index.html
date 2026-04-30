@@ -1,0 +1,102 @@
+<!-- index.html -->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Attendance System</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="main">
+
+        <h1>Online Attendance Management System</h1>
+
+        <button class="logout-btn"
+            onclick="logout()">
+            Logout
+        </button>
+
+        <div class="container">
+
+            <!-- Roll Number -->
+            <input type="number"
+                id="rollNo"
+                placeholder="Enter Roll Number"
+                onkeyup="findStudent()">
+
+            <!-- Student Name Auto -->
+            <input type="text"
+                id="name"
+                placeholder="Student Name"
+                readonly>
+
+            <!-- Class -->
+            <input type="text"
+                id="className"
+                placeholder="Enter Class">
+
+            <!-- Section -->
+            <input type="text"
+                id="section"
+                placeholder="Enter Section">
+
+            <!-- Status -->
+            <select id="status">
+
+                <option value="Present">
+                    Present
+                </option>
+
+                <option value="Absent">
+                    Absent
+                </option>
+
+            </select>
+
+            <button onclick="markAttendance()">
+                Mark Attendance
+            </button>
+
+        </div>
+
+        <h2>Attendance Records</h2>
+
+        <table>
+
+            <thead>
+
+                <tr>
+
+                    <th>Roll No</th>
+                    <th>Student Name</th>
+                    <th>Class</th>
+                    <th>Section</th>
+                    <th>Status</th>
+                    <th>Date & Time</th>
+                    <th>Action</th>
+
+                </tr>
+
+            </thead>
+
+            <tbody id="tableData">
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
